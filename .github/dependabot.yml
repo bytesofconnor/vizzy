@@ -11,6 +11,13 @@ updates:
       - dependency-name: typescript
         update-types:
           - version-update:semver-major
+      # jsdom 27+ require()s ESM-only packages such as @exodus/bytes. The
+      # share PNG runtime cannot load those, so image routes 500. Stay on
+      # 26.1.0. See https://github.com/bytesofconnor/vizzy/pull/95 and
+      # https://github.com/bytesofconnor/vizzy/pull/115.
+      - dependency-name: jsdom
+        update-types:
+          - version-update:semver-major
     groups:
       npm:
         applies-to: version-updates

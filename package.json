@@ -28,7 +28,7 @@
     "@typescript-eslint/eslint-plugin": "^8.76.0",
     "@typescript-eslint/parser": "^8.0.0",
     "eslint": "^10.17.0",
-    "jsdom": "31.3.0",
+    "jsdom": "26.1.0",
     "prettier": "^3.10.3",
     "turbo": "^2.11.17",
     "typescript": "~6.0.3"
@@ -37,6 +37,6 @@
     "node": ">=22.22.2"
   },
   "overrides": {
-    "jsdom": "31.3.0"
+    "jsdom": "26.1.0"
   }
 }
